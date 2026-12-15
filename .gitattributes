@@ -1,0 +1,9 @@
+* text=auto
+
+# Windows-скрипты должны выгружаться с CRLF, чтобы cmd.exe их корректно читал.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+*.exe binary
+*.ico binary
